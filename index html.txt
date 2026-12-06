@@ -1,0 +1,38 @@
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI短剧播放页</title>
+<style>
+body { font-family: sans-serif; margin: 0; background: #111; color: #fff; text-align: center; }
+header { padding: 20px; background: #222; }
+.player-container { max-width: 800px; margin: 20px auto; }
+video { width: 100%; border-radius: 8px; }
+.playlist { display: flex; justify-content: center; gap: 10px; margin-top: 20px; }
+button { padding: 10px 20px; cursor: pointer; background: #e50914; color: white; border: none; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+<h1>精选AI短剧</h1>
+</header>
+<div class="player-container">
+<video id="videoPlayer" controls>
+<source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+您的浏览器不支持视频播放。
+</video>
+</div>
+<div class="playlist">
+<button onclick="changeVideo(1)">第一集</button>
+<button onclick="changeVideo(2)">第二集</button>
+</div>
+<script>
+function changeVideo(ep) {
+const player = document.getElementById('videoPlayer');
+if(ep === 1) player.src = "https://www.w3schools.com/html/mov_bbb.mp4";
+if(ep === 2) player.src = "https://www.w3schools.com/html/movie.mp4";
+player.play();
+}
+</script>
+</body>
+</html>
